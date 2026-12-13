@@ -1,18 +1,18 @@
-# 깻잎 1주 뒤 도매가격 예측
+# 깻잎 도매가격 예측
 
 기계학습실습 기말 프로젝트 · 23011848 김우린 (데이터사이언스학과)
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kwl03030303-hub/kkaennip-price-forecast/blob/main/kkaennip_forecast.ipynb)
 
-발표 영상: [업로드 후 링크]
+발표 영상: https://youtu.be/_rnAHmxkOTo
 
 ## 프로젝트 소개
 
-가격 흐름, 명절, 날씨, 다른 채소 가격을 이용해 1주 뒤 가락시장 깻잎 가격을 예측했습니다.
+가격 흐름, 명절, 날씨, 다른 채소 가격을 이용해 가락시장 깻잎 가격을 내일부터 1주 뒤까지 예측했습니다.
 
 - 데이터: 2021년 1월 ~ 2026년 12월, 1,798일
 - 모델: 10개 모델을 비교한 뒤 Voting(Ridge + RandomForest + LightGBM)을 최종 모델로 선택
-- 결과: 평균 오차 4,827원. "오늘 가격 그대로" 예측(6,010원)보다 19.7% 줄었습니다.
+- 결과(1주 뒤 예측): 평균 오차 4,827원. "오늘 가격 그대로" 예측(6,010원)보다 19.7% 줄었습니다.
 
 ## 실행 방법 (Colab)
 
